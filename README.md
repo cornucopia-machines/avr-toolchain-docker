@@ -21,7 +21,7 @@ Look up a tag's digest with `docker buildx imagetools inspect ghcr.io/cornucopia
   release. The SBOM is a build artifact, and is attached to the published image as an attestation:
   `docker buildx imagetools inspect ghcr.io/cornucopia-machines/avr-toolchain:latest --format '{{ json .SBOM }}'`.
 - **Weekly**, the [Image scan](.github/workflows/image-scan.yml) rescans `latest` and opens a `security` issue for
-  each fixable vulnerability disclosed since. Running Build again picks up Alpine's fixes.
+  each fixable vulnerability disclosed since, and runs Build again, which picks up Alpine's fixes.
 - **Dependabot** proposes new Alpine releases (the `FROM` is pinned to `alpine:3.x`) and action updates.
 - The org's shared secret scan and Actions lint run on pull requests; see
   [cornucopia-machines/.github](https://github.com/cornucopia-machines/.github).
