@@ -1,7 +1,7 @@
 # Pinned to an Alpine release rather than `latest`, so a new release arrives as a Dependabot PR
 # that CI builds and scans first. Alpine, because it packages a recent avr-gcc (Debian's is much
 # older) and keeps the image small.
-FROM alpine:3.24
+FROM alpine:3.25
 
 LABEL org.opencontainers.image.source=https://github.com/cornucopia-machines/avr-toolchain-docker
 LABEL org.opencontainers.image.description="AVR toolchain (avr-gcc, avr-libc, avrdude, CMake, Ninja, Clang) for building ATtiny firmware"
